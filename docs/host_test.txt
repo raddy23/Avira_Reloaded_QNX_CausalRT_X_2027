@@ -1,0 +1,7 @@
+Linux container GCC host test; exit 0. Not QNX or Windows evidence.
+0,50,OK
+1,58,OK
+2,66,OK
+3,74,OK
+4,162,WAIT
+5,90,OK
