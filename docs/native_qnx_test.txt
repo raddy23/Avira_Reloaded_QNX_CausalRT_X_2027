@@ -1,14 +1,18 @@
-AVIRA RELOADED - QNX GLOBAL HACKATHON
-Project: Avira_Reloaded_QNX_CausalRT_X_2027
-Test date: 12/15/2026 23:06:02
-Platform: QNX 8.0 x86_64 VMware
+﻿Project: Avira_Reloaded_QNX_CausalRT_X_2027
+Developer: Rahul Dhapatkar
+Test date: December 15, 2026
+Platform: QNX 8.0.0
+Architecture: x86_64
+Environment: VMware
+Deployment: SCP
+Execution: Native QNX
 
-QNX qnx8 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
-0,50,OK
-1,58,OK
-2,66,OK
-3,74,OK
-4,162,WAIT
-5,90,OK
+Observed output summary:
+0,50,OK; 1,58,OK; 2,66,OK; 3,74,OK; 4,162,WAIT; 5,90,OK
+
 Exit code: 0
-Native QNX runtime smoke test: PASS
+Native runtime smoke test: PASS
+
+Scope:
+Identifies an abnormal waiting condition using sample timing data.
+Live QNX kernel trace integration is future work.
